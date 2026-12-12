@@ -1,4 +1,4 @@
-# penguin - CTF\_writeup-EHAX CTF2026
+# penguin - CTF_writeup-EHAX CTF2026
 
 > In a colony of many, one penguin's path is an anomaly. Silence the crowd to hear the individual.
 
