@@ -1,31 +1,35 @@
 # Table of contents
 
-- [ctf-writeups](README.md)
+- [CTF Write-ups](README.md)
 
-## 🌐 MCTF 5.0 2026
+## CyberGames 2026
 
-- [Jobless2_Write-up writeup](MCTF-5.0-2026/Jobless2_Write-up.md)
+- [Overview](cybergames-2026/README.md)
+  - [Gamer Challenge](cybergames-2026/gamer_challenge_wu.md)
+  - [Insider Challenge](cybergames-2026/insider_challenge_writeup.md)
+  - [rEquestria](cybergames-2026/rEquestria_chall.md)
 
-## 🥟 Pragyan CTF2026
+## EHAX CTF
 
-- [The Epstein Files – CTF writeup](pragyan-ctf2026/epstein_files_writeup.md)
-- [H@rDl4u6H - CTF writeup](pragyan-ctf2026/h-rdl4u6h-ctf_writeup.md)
+- [Overview](ehax-ctf/README.md)
+  - [808080](ehax-ctf/808080.md)
+  - [date_spot](ehax-ctf/date_spot.md)
+  - [idinahui](ehax-ctf/idinahui_writeup.md)
+  - [PAINTER](ehax-ctf/PAINTER_writeup.md)
+  - [Penguin](ehax-ctf/Penguin_writeup.md)
 
-## 🛡️ CyberGames 2026
+## MCTF 5.0 - 2026
 
-- [Gamer Challenge — CTF writeup](CyberGames2026/gamer_challenge_wu.md)
-- [Insider Challenge — CTF writeup](CyberGames2026/insider_challenge_writeup.md)
-- [rEquestria — CTF writeup](CyberGames2026/rEquestria_chall.md)
+- [Overview](mctf-5.0-2026/README.md)
+  - [Jobless2](mctf-5.0-2026/Jobless2_Write-up.md)
 
-## 👻 EHAX CTF
+## Pragyan CTF 2026
 
-- [#808080 — CTF writeup](ehax-ctf/808080.md)
-- [date_spot — CTF writeup](ehax-ctf/date_spot.md)
-- [painter — CTF writeup](ehax-ctf/PAINTER_writeup.md)
-- [penguin — CTF writeup](ehax-ctf/Penguin_writeup.md)
-- [idinahui — CTF writeup](ehax-ctf/idinahui_writeup.md)
+- [Overview](pragyan-ctf-2026/README.md)
+  - [The Epstein Files](pragyan-ctf-2026/epstein_files_writeup.md)
+  - [H@rDl4u6H](pragyan-ctf-2026/h-rdl4u6h-ctf_writeup.md)
 
-## 🧩 UDCtf 2026
+## UDCtf 2026
 
-- [2d to 3d - ctf writeup](udctf-2026/2d_to_3d.md)
-
+- [Overview](udctf-2026/README.md)
+  - [2D to 3D](udctf-2026/2d_to_3d.md)

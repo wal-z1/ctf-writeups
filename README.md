@@ -1,13 +1,8 @@
-# ctf-writeups
+# CTF Write-ups
 
-#### Welcome
+A collection of Capture The Flag challenge write-ups, organized by event and year.
 
-This repository contains my Capture The Flag (CTF) challenge writeups.
+![CTF write-ups](.gitbook/assets/image.png)
 
-The repo holds the writeups as readable markdown — displayed visually on GitBook, and published on Medium.
-
-<figure><img src=".gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
-
-🔖 [GitBook](https://wal-z1.gitbook.io/ctf-writeups) — full writeup collection
-
-✍️ [Medium](https://medium.com/@ow_bouhenika) — published stories
+- [GitBook](https://wal-z1.gitbook.io/ctf-writeups) - Full write-up collection
+- [Medium](https://medium.com/@ow_bouhenika) - Published stories
