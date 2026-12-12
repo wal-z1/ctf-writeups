@@ -136,7 +136,7 @@ sox filtered.wav -n spectrogram \
 -o clean_flag.png
 ```
 
-![](https://raw.githubusercontent.com/wal-z1/ctf-writeups/main/.gitbook/assets/penguine-chall-specto.png)
+![](https://raw.githubusercontent.com/wal-z1/ctf-writeups/main/.gitbook/assets/penguin_challenge_specto.png)
 
 ---
 
@@ -144,9 +144,9 @@ sox filtered.wav -n spectrogram \
 
 The spectrogram revealed text written into the frequency domain of the difference signal. I zoomed in to read it more clearly:
 
-![](https://raw.githubusercontent.com/wal-z1/ctf-writeups/main/.gitbook/assets/penguine-chall-specto.pngzoomed1.png)
+![](https://raw.githubusercontent.com/wal-z1/ctf-writeups/main/.gitbook/assets/penguin_challenge_specto_zoomed1.png)
 
-![](https://raw.githubusercontent.com/wal-z1/ctf-writeups/main/.gitbook/assets/penguine-chall-specto.pngzoomed2.png)
+![](https://raw.githubusercontent.com/wal-z1/ctf-writeups/main/.gitbook/assets/penguin_challenge_specto_zoomed2.png)
 
 ```
 EH4X{0n3_tr4ck_m1nd_tw0_tr4ck_f1les}
