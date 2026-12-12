@@ -1,5 +1,5 @@
 # CyberGames 2026
 
-- [Gamer Challenge](gamerChallengeWriteup.md)
-- [Insider Challenge](insiderChallengeWriteup.md)
-- [rEquestria](rEquestriaChall.md)
+- [Gamer Challenge](gamerChallengeWriteUp.md)
+- [Insider Challenge](insiderChallengeWriteUp.md)
+- [rEquestria](rEquestriaWriteUp.md)

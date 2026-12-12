@@ -1,7 +1,7 @@
 # EHAX CTF
 
-- [808080](808080.md)
-- [Date Spot](dateSpot.md)
-- [idinahui](idinahuiWriteup.md)
-- [Painter](painterWriteup.md)
-- [Penguin](penguinWriteup.md)
+- [808080](808080WriteUp.md)
+- [Date Spot](dateSpotWriteUp.md)
+- [idinahui](idinahuiWriteUp.md)
+- [Painter](painterWriteUp.md)
+- [Penguin](penguinWriteUp.md)
